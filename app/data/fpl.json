@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "currentSeason": "2026-27",
-  "revision": "01335133b1089239",
+  "revision": "142cb986ec6f601c",
   "seasons": [
     {
       "season": "2026-27",
       "status": "partial",
-      "sourceRevision": "b7125c4d959dca84a7ac92572b71781c6cce75d53978abc71f1a60c12b88d179",
+      "sourceRevision": "4c2a8bb8ce2c1ae2d817d8b829c2c21e2e30145efe93198a780ce2600fc1e81f",
       "sourceUpdatedAt": null,
-      "importedAt": "2026-12-09T07:18:50.977Z",
-      "contentHash": "a059fbec23caf900b557c1167f1f19e43a10cc76c02a258bf9833707cf574cd8",
+      "importedAt": "2026-12-09T22:54:26.806Z",
+      "contentHash": "da045f80d75c5a473a8a5d1fd49200e92c4ee802b7f3f30e4b6e6d9197333f3c",
       "source": "official",
       "sourceURL": "https://fantasy.premierleague.com/api/bootstrap-static/",
-      "capturedAt": "2026-12-09T07:18:50.974Z",
+      "capturedAt": "2026-12-09T22:54:26.805Z",
       "coverage": {
         "events": [
           {
@@ -283,7 +283,7 @@
           }
         ]
       },
-      "dataChangedAt": "2026-12-09T07:18:50.977Z"
+      "dataChangedAt": "2026-12-09T22:54:26.806Z"
     },
     {
       "season": "2025-26",
